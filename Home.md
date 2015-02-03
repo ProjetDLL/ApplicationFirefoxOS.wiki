@@ -1,0 +1,1 @@
+Ce projet a pour but de concevoir une application de programme TV pour la plateforme Firefox OS.
