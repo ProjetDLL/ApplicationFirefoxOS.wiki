@@ -4,7 +4,7 @@ L'application est développée en utilisant les standards du web (HTML5, CSS3, J
 Notre application récolte la liste des programmes TV depuis le site : **http:/xmltv.dtdnsnet/** . 
 Nous tenons d'ailleurs à remercier l'admin de ce dernier, qui nous a été d'une grande aide et qui s'est montré disponible aux moindres de nos questions.
 Le projet étant Open Source, pourra être repris par de futurs étudiants entre autres.
-Vous pourrez voir, que nous avons voulu faire retranscrire notre démarche de travail entre les différents commit (commit de test, etc .), afin que vous puissiez vous approprier le projet à des points très précis.
+Vous pourrez voir, que nous avons voulu faire retranscrire notre démarche de travail entre les différents commit (commit de test, etc .), afin que vous puissiez vous approprier le projet à partir de points bien précis.
 
-Comme pour notre précédent projet (R&D) nous ajouteront, après notre soutenances, diverses fiches. Ces fiches seront la forme d'axes d'améliorations, afin de donner une piste à la relève ;)
+Comme pour notre précédent projet (R&D) nous ajouteront, après notre soutenances, diverses fiches. Ces fiches seront sous la forme d'axes d'améliorations, afin de donner des pistes pour la relève ;)
 
